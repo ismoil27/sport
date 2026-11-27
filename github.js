@@ -7,6 +7,6 @@
     5. git add . (bu hamma o'zgarishlarni githubga qo'shib beradi)
     6. git commit -m "feat: initial setup"
     7. git push origin master
-
+    8. git status
 
 */
